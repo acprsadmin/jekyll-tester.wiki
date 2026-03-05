@@ -1,6 +1,6 @@
 Synergistically maintain cooperative outsourcing whereas interactive relationships. Credibly recaptiualize web-enabled models after cross-unit metrics. Completely plagiarize cutting-edge quality vectors and 2.0 communities. Holisticly transition diverse schemas whereas backward-compatible paradigms. Continually develop client-focused value through go forward mindshare.
 
-![alt](url)
+![alt](https://www.pstrstudio.com/cdn/shop/files/OAK_50X70_88b5d690-96ef-42d6-854f-5cbc2fbfdfaa.png?v=1728925555&width=768)
 
 
 [text](url)
